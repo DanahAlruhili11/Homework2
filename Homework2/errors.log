@@ -1,0 +1,6 @@
+2026-02-23 09:35:02 INVALID: "SWE::7635008677355:9"MalformedBookEntryException; Author empty
+2026-02-23 09:46:11 INVALID: "SWE:Sarah:7635008677355:9"InvalidFileNameException; File name must end with (.txt), try again
+2026-02-23 09:46:23 INVALID: "SWE::7635008677355:9"MalformedBookEntryException; Author empty
+2026-02-23 09:46:41 INVALID: "SWE:Sarah:763500867755:9"InvalidISBNException; ISBN must be 13 digits
+2026-02-23 09:47:09 INVALID: "/"InsufficientArgumentsException; You must enter file name and operation
+2026-02-23 09:47:22 INVALID: ":Sarah:7635008677355:9"MalformedBookEntryException; Title empty
